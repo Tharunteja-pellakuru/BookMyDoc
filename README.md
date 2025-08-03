@@ -1,70 +1,133 @@
-# Getting Started with Create React App
+# BookMyDoc – Healthcare Appointment Booking Interface
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+BookMyDoc is a responsive web application built with React.js that allows users to:
 
-## Available Scripts
+View doctors by specialty
 
-In the project directory, you can run:
+Explore detailed profiles
 
-### `npm start`
+Book appointments based on doctor availability
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+Manage bookings from the "My Appointments" section
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+# 🔧 Features
 
-### `npm test`
+Responsive UI (Mobile to Desktop)
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+Login using mock data or sign up with custom credentials
 
-### `npm run build`
+View top doctors with their specialties, experience, and availability
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+Check availability based on selected date and time
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+Book and cancel appointments
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Context API for global appointment state
 
-### `npm run eject`
+LocalStorage-based user registration and appointment persistence
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+# 🛠️ Tech Stack
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+Frontend: React.js, Tailwind CSS
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+State Management: React Context API
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Routing: React Router
 
-## Learn More
+Mock Data: Static JSON
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+Auth: Cookie-based context or localStorage mock logic
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+# 🚀 Getting Started
 
-### Code Splitting
+Clone the Repository
+Run:
+git clone https://github.com/your-username/bookmydoc.git
+cd bookmydoc
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Install Dependencies
+Run:
+npm install
 
-### Analyzing the Bundle Size
+Start the App
+Run:
+npm run dev
+App runs at: http://localhost:5173
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+# 👤 Login with Mock Users
 
-### Making a Progressive Web App
+You can login using mock data from src/data/mockUsers.js. Example users:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+Name: John Doe  
+Email: john@example.com  
+Password: 123456  
+Another user:
 
-### Advanced Configuration
+You can also add more mock users to the mockUsers file.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+# 📝 Sign Up as a New User
 
-### Deployment
+Navigate to /signup or click "Sign Up"
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+Enter your name, email, password, and confirm password
 
-### `npm run build` fails to minify
+Your account will be saved to localStorage
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+After signup, log in via /login
+
+# 📅 Booking an Appointment
+
+Go to Home Page or Find Doctors section
+
+Click on a doctor to view their profile
+
+View their available days and timings
+
+Enter your name, date, and time in the form
+
+Click "Confirm Appointment"
+
+You’ll see it listed in the "My Appointments" tab
+
+# 📂 Folder Structure Overview
+
+src/
+│
+├── components/ # DoctorCard, ImageCarousel, Navbar, Footer, etc.
+├── context/ # AuthContext, AppointmentContext
+├── data/ # mockUsers.js, doctors.js
+├── pages/ # LoginPage, SignupPage, HomePage, DoctorProfile, etc.
+├── App.jsx # Main routing setup
+└── main.jsx # React entry point
+🌐 Explore All Features
+
+# Feature Route
+
+Home /
+View Doctors /
+Doctor Profile & Booking /doctor/:id
+My Appointments /appointments
+Login /login
+Sign Up /signup
+About Us /about
+
+# 🧪 Testing Tips
+
+Try booking on a day the doctor is unavailable
+
+Try booking outside of doctor’s working hours
+
+Cancel a booked appointment
+
+Refresh the page to check appointment persistence
+
+Try signing up with the same email again (should show alert)
+
+# 📧 Contact
+
+If you need support, email:
+support@bookmydoc.com
+
+📜 License
+
+This project is built for educational and demonstration purposes only.
